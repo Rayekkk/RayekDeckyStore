@@ -18,15 +18,22 @@
     ],
     "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/LegionGo2Companion.png",
     "created": "2026-09-06T21:38:26Z",
-    "updated": "2026-11-12T08:31:23Z",
-    "downloads": 4150,
+    "updated": "2026-12-08T21:25:05Z",
+    "downloads": 4154,
     "versions": [
+      {
+        "name": "2.5.0",
+        "hash": "e8c1790e70fdcd972abb924ef9c7e2e68198d9793fcebcf0bb281f6196f12797",
+        "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.5.0/LegionGo2Companion-2.5.0.zip",
+        "created": "2026-12-08T21:25:05Z",
+        "downloads": 3
+      },
       {
         "name": "2.4.2",
         "hash": "5d88731f0a7eb857e7676a4594a9995d69c5d02904d6b67ce2805775e03dafc5",
         "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.2/LegionGo2Companion-2.4.2.zip",
         "created": "2026-11-12T08:31:23Z",
-        "downloads": 959
+        "downloads": 960
       },
       {
         "name": "2.4.1",
@@ -133,9 +140,16 @@
     ],
     "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/Ayaneo3Companion.png",
     "created": "2026-08-23T20:51:35Z",
-    "updated": "2026-11-15T18:10:54Z",
-    "downloads": 948,
+    "updated": "2026-12-08T21:19:27Z",
+    "downloads": 950,
     "versions": [
+      {
+        "name": "1.5.0",
+        "hash": "7e9ae861b020329a6a883f2e866c0d897b7c5075d6716f2d89f5fab3c25c82a9",
+        "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.5.0/Ayaneo3Companion-1.5.0.zip",
+        "created": "2026-12-08T21:19:27Z",
+        "downloads": 2
+      },
       {
         "name": "1.4.0",
         "hash": "447ad52ea103008395c8c6d9b63e85dde4aa4e5e0139d79916db76a7427d5ddf",
@@ -202,14 +216,14 @@
     "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/DeckyVibranceHDR.png",
     "created": "2026-07-28T20:41:10Z",
     "updated": "2026-12-08T18:46:27Z",
-    "downloads": 3808,
+    "downloads": 3812,
     "versions": [
       {
         "name": "1.4.0",
         "hash": "0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361",
         "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.4.0/DeckyVibranceHDR-1.4.0.zip",
         "created": "2026-12-08T18:46:27Z",
-        "downloads": 1
+        "downloads": 5
       },
       {
         "name": "1.3.0",
@@ -277,21 +291,21 @@
     "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/DeckyEQ.png",
     "created": "2026-09-07T19:52:39Z",
     "updated": "2026-12-08T20:23:26Z",
-    "downloads": 950,
+    "downloads": 957,
     "versions": [
       {
         "name": "1.2.0",
         "hash": "b9c0a2afb47d97a216b49a42af7c0cdba00666050a9ec9957c663feda8a627b8",
         "artifact": "https://github.com/Rayekkk/DeckyEQ/releases/download/1.2.0/DeckyEQ-1.2.0.zip",
         "created": "2026-12-08T20:23:26Z",
-        "downloads": 0
+        "downloads": 6
       },
       {
         "name": "1.1.1",
         "hash": "af0a42c91797b01512cd8e349ec2580546c8377301352100f9fc207231b31698",
         "artifact": "https://github.com/Rayekkk/DeckyEQ/releases/download/1.1.1/DeckyEQ-1.1.1.zip",
         "created": "2026-12-03T22:27:38Z",
-        "downloads": 97
+        "downloads": 98
       },
       {
         "name": "1.1.0",
@@ -322,15 +336,22 @@
     ],
     "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/SpotiDeck.png",
     "created": "2026-09-06T21:21:23Z",
-    "updated": "2026-12-03T22:52:34Z",
-    "downloads": 1380,
+    "updated": "2026-12-08T20:47:24Z",
+    "downloads": 1385,
     "versions": [
+      {
+        "name": "2.1.0",
+        "hash": "17aef029f7d0518707dfd6cfb25deb92b93302db187b84027c5f025c841f7cfa",
+        "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/2.1.0/SpotiDeck-2.1.0.zip",
+        "created": "2026-12-08T20:47:24Z",
+        "downloads": 4
+      },
       {
         "name": "2.0.0",
         "hash": "f74e7b863545bc4b432da77e0e04649949c8818a451f0ef980f009a77e933404",
         "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/2.0.0/SpotiDeck-2.0.0.zip",
         "created": "2026-12-03T22:52:34Z",
-        "downloads": 97
+        "downloads": 98
       },
       {
         "name": "1.1.1",
@@ -370,21 +391,21 @@
     "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/FSR4Injector.png",
     "created": "2026-10-25T02:14:06Z",
     "updated": "2026-12-08T19:25:24Z",
-    "downloads": 5452,
+    "downloads": 5474,
     "versions": [
       {
         "name": "1.4.0",
         "hash": "fba055eecbd68183e409f519c3f36baa8d25969df246214582c8629aed597e3e",
         "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.4.0/FSR4Injector-1.4.0.zip",
         "created": "2026-12-08T19:25:24Z",
-        "downloads": 15
+        "downloads": 36
       },
       {
         "name": "1.3.0",
         "hash": "5cb6e191de3b62ef0bc9e4d85a8f6123d0f7d0ad8cc41f056256d625a8c19240",
         "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.3.0/FSR4Injector-1.3.0.zip",
         "created": "2026-12-04T09:57:08Z",
-        "downloads": 870
+        "downloads": 871
       },
       {
         "name": "1.2.1",
@@ -431,14 +452,14 @@
     "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/DeckyLS.png",
     "created": "2026-10-30T19:48:37Z",
     "updated": "2026-12-08T20:06:08Z",
-    "downloads": 631,
+    "downloads": 635,
     "versions": [
       {
         "name": "1.1.0",
         "hash": "b7e11553f10220f736af3f982592f87fc25a536bef2f827954ade9f7df198f55",
         "artifact": "https://github.com/Rayekkk/DeckyLS/releases/download/1.1.0/DeckyLS-1.1.0.zip",
         "created": "2026-12-08T20:06:08Z",
-        "downloads": 1
+        "downloads": 5
       },
       {
         "name": "1.0.1",
@@ -470,14 +491,14 @@
     "image_url": "https://raw.githubusercontent.com/Rayekkk/RayekDeckyStore/main/assets/DeckyReshade.png",
     "created": "2026-11-03T18:08:05Z",
     "updated": "2026-12-08T19:55:36Z",
-    "downloads": 398,
+    "downloads": 403,
     "versions": [
       {
         "name": "1.1.0",
         "hash": "2e4fd9301a4cffbbc7225ff19c920982f8bfd3d9c01232d0f8acca5d999aa033",
         "artifact": "https://github.com/Rayekkk/DeckyReshade/releases/download/1.1.0/DeckyReshade-1.1.0.zip",
         "created": "2026-12-08T19:55:36Z",
-        "downloads": 1
+        "downloads": 6
       },
       {
         "name": "1.0.0",

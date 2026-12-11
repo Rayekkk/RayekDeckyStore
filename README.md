@@ -1,238 +1,143 @@
+<p><img src="docs/banner.png" alt="RayekDeckyStore: All my Decky plugins" width="100%"></p>
+
 <div align="center">
 
-<img src="assets/logo.webp" alt="RayekDeckyStore: every Rayek plugin, one store" width="760">
+[![Last commit](https://img.shields.io/github/last-commit/Rayekkk/RayekDeckyStore?label=last%20commit&style=flat-square&logoColor=white&logo=git&color=0969DA)](https://github.com/Rayekkk/RayekDeckyStore/commits/main)
+[![License](https://img.shields.io/badge/license-BSD--3--Clause-9A6700?style=flat-square&logoColor=white&logo=opensourceinitiative)](LICENSE)
+[![Plugins](https://img.shields.io/badge/plugins-8-6E40C9?style=flat-square)](#plugins)
+[![System](https://img.shields.io/badge/system-SteamOS-0E7490?style=flat-square&logoColor=white&logo=steam)](#installation)
 
-[![Store](https://img.shields.io/badge/store-custom_channel-C2410C?style=for-the-badge&labelColor=141417)](#installation)
-[![Plugins](https://img.shields.io/badge/plugins-Legion_Go_·_AYANEO_·_any_handheld-15803D?style=for-the-badge&labelColor=141417)](#plugins)
-[![Hosting](https://img.shields.io/badge/hosting-GitHub_Pages_+_Worker-6E40C9?style=for-the-badge&labelColor=141417)](#how-it-works)
-[![Requires](https://img.shields.io/badge/requires-Decky_Loader-0969DA?style=for-the-badge&labelColor=141417)](https://decky.xyz)
+**All my Decky Loader plugins in one store.** Add one address and they install and update through Decky's own **Store** tab, like plugins from the official store.
 
-**Every Rayek plugin, one store.**
-A custom plugin store for [Decky Loader](https://decky.xyz), holding my plugins for the Lenovo Legion Go and AYANEO
-handhelds, plus hardware-independent utilities. Add the address once and they install and update through Decky's own
-**Store** tab, like anything else.
-
-[Installation](#installation) · [Plugins](#plugins) · [How it works](#how-it-works) · [License](#license)
+[Installation](#installation) · [Plugins](#plugins) · [Common problems](#common-problems) · **[How it works](docs/GUIDE.md)**
 
 </div>
-
----
 
 ## Installation
 
-Copy this address:
+1. Install [Decky Loader](https://decky.xyz) if you do not already have it.
+2. In Gaming Mode, open **Quick Access Menu → Decky → Settings → General**.
+3. Set **Store channel** to **Custom** and paste this address:
 
-```
-https://decky.rayek.workers.dev
-```
+   ```
+   https://decky.rayek.workers.dev
+   ```
 
-On the device, open **Decky → Settings → General → Store channel**, switch it to **Custom**,
-and paste the address into the field that appears. The **Store** tab then lists the plugins
-below that have a public installation release.
+4. Open Decky's **Store** tab and install what you need.
 
-Switching back to **Default** at any time restores the official store. Plugins already
-installed from here stay installed.
+Already have one of my plugins? **About → Use Rayek's store** in the plugin does the same.
 
----
+Plugins from the official store stay installed, but get no update offers while this channel is selected. To go back, set **Store channel** to **Default**. Plugins installed from here stay installed too.
 
 ## Plugins
 
-### Legion Go 2 Companion
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/LegionGo2Companion"><img src="assets/LegionGo2Companion.png" alt="Legion Go 2 Companion"></a>
 
-<div align="center">
+**[Legion Go 2 Companion](https://github.com/Rayekkk/LegionGo2Companion)**
+[![Release](https://img.shields.io/github/v/release/Rayekkk/LegionGo2Companion?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/LegionGo2Companion/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/LegionGo2Companion/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/LegionGo2Companion/releases)
 
-<a href="https://github.com/Rayekkk/LegionGo2Companion"><img src="assets/LegionGo2Companion.png" alt="Legion Go 2 Companion" width="640"></a>
+TDP, fans, vibration, lighting, buttons, gyro, controller firmware, battery and HDR fixes for the Legion Go 2, also in Desktop Mode. Early beta on the Legion Go and Legion Go S.
 
-[![Release](https://img.shields.io/github/v/release/Rayekkk/LegionGo2Companion?style=for-the-badge&label=release&color=C2410C&labelColor=141417)](https://github.com/Rayekkk/LegionGo2Companion/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/LegionGo2Companion/total?style=for-the-badge&label=downloads&color=15803D&labelColor=141417)](https://github.com/Rayekkk/LegionGo2Companion/releases)
-[![License](https://img.shields.io/github/license/Rayekkk/LegionGo2Companion?style=for-the-badge&label=license&color=424A53&labelColor=141417)](https://github.com/Rayekkk/LegionGo2Companion/blob/main/LICENSE)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/Ayaneo3Companion"><img src="assets/Ayaneo3Companion.png" alt="AYANEO 3 Companion"></a>
 
-</div>
+**[AYANEO 3 Companion](https://github.com/Rayekkk/Ayaneo3Companion)**
+[![Release](https://img.shields.io/github/v/release/Rayekkk/Ayaneo3Companion?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/Ayaneo3Companion/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/Ayaneo3Companion/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/Ayaneo3Companion/releases)
 
-**[Legion Go 2 Companion](https://github.com/Rayekkk/LegionGo2Companion)** brings TDP and CPU profiles, Fan Control with custom curves, battery protection, controller haptics, gyro, controller sleep, lighting, button remapping, controller firmware updates, an HDR brightness fix for games and Wi-Fi controls into one Steam overlay, with the same controls in a Desktop Mode app. It includes the features of LeGoTDP, LeGoVibeControl and the HDR fix from LeGo2BrightnessFix (SteamOS 3.9 handles the rest of the screen natively). Early beta on the Legion Go and Legion Go S.
+TDP, fans, vibration, lighting, extra buttons, Magic Modules, charge bypass, speaker tuning and OLED support for the AYANEO 3.
 
-Uninstall the overlapping standalone plugins before installing Companion: it pauses while they are installed and does not import their settings. See the [migration instructions](https://github.com/Rayekkk/LegionGo2Companion#installation).
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/DeckyEQ"><img src="assets/DeckyEQ.png" alt="DeckyEQ"></a>
 
----
+**[DeckyEQ](https://github.com/Rayekkk/DeckyEQ)**
+[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyEQ?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyEQ/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyEQ/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyEQ/releases)
 
-### AYANEO 3 Companion
+Ten-band equalizer with a curve editor, bass, treble, stereo width, volume boost, presets and a sound for each game.
 
-<div align="center">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/DeckyVibranceHDR"><img src="assets/DeckyVibranceHDR.png" alt="Decky Vibrance HDR"></a>
 
-<a href="https://github.com/Rayekkk/Ayaneo3Companion"><img src="assets/Ayaneo3Companion.png" alt="AYANEO 3 Companion" width="640"></a>
+**[Decky Vibrance HDR](https://github.com/Rayekkk/DeckyVibranceHDR)**
+[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyVibranceHDR?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyVibranceHDR/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyVibranceHDR/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyVibranceHDR/releases)
 
-[![Release](https://img.shields.io/github/v/release/Rayekkk/Ayaneo3Companion?style=for-the-badge&label=release&color=C2410C&labelColor=141417)](https://github.com/Rayekkk/Ayaneo3Companion/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/Ayaneo3Companion/total?style=for-the-badge&label=downloads&color=15803D&labelColor=141417)](https://github.com/Rayekkk/Ayaneo3Companion/releases)
-[![License](https://img.shields.io/github/license/Rayekkk/Ayaneo3Companion?style=for-the-badge&label=license&color=424A53&labelColor=141417)](https://github.com/Rayekkk/Ayaneo3Companion/blob/main/LICENSE)
+Color saturation for SDR and HDR, adjusted to the built-in screen of your handheld, also per game.
 
-</div>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/FSR4Injector"><img src="assets/FSR4Injector.png" alt="FSR4 Injector"></a>
 
-**[AYANEO 3 Companion](https://github.com/Rayekkk/Ayaneo3Companion)** brings the handheld's hardware controls into Decky Loader: TDP and CPU profiles, Fan Control with custom curves, vibration, lighting, rear-button bindings with TM Guard, Magic Modules, charge bypass, smart-amplifier audio and OLED display support, all from Game Mode.
+**[FSR4 Injector](https://github.com/Rayekkk/FSR4Injector)**
+[![Release](https://img.shields.io/github/v/release/Rayekkk/FSR4Injector?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/FSR4Injector/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/FSR4Injector/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/FSR4Injector/releases)
 
----
+AMD's official FSR 4.1 in games with FSR 3.1 or newer, for handhelds with RDNA 3.5 graphics such as the Radeon 890M.
 
-### DeckyVibranceHDR
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/DeckyLS"><img src="assets/DeckyLS.png" alt="DeckyLS"></a>
 
-<div align="center">
+**[DeckyLS](https://github.com/Rayekkk/DeckyLS)**
+[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyLS?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyLS/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyLS/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyLS/releases)
 
-<a href="https://github.com/Rayekkk/DeckyVibranceHDR"><img src="assets/DeckyVibranceHDR.png" alt="DeckyVibranceHDR" width="640"></a>
+Lossless Scaling frame generation, 2× to 8× per game, changed while you play. Needs Lossless Scaling from Steam.
 
-[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyVibranceHDR?style=for-the-badge&label=release&color=C2410C&labelColor=141417)](https://github.com/Rayekkk/DeckyVibranceHDR/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyVibranceHDR/total?style=for-the-badge&label=downloads&color=15803D&labelColor=141417)](https://github.com/Rayekkk/DeckyVibranceHDR/releases)
-[![License](https://img.shields.io/github/license/Rayekkk/DeckyVibranceHDR?style=for-the-badge&label=license&color=424A53&labelColor=141417)](https://github.com/Rayekkk/DeckyVibranceHDR/blob/main/LICENSE)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/DeckyReshade"><img src="assets/DeckyReshade.png" alt="DeckyReshade"></a>
 
-</div>
+**[DeckyReshade](https://github.com/Rayekkk/DeckyReshade)**
+[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyReshade?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyReshade/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyReshade/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyReshade/releases)
 
-**[DeckyVibranceHDR](https://github.com/Rayekkk/DeckyVibranceHDR)** is saturation control under gamescope, in SDR and HDR alike. Which mapping applies is read from the panel's EDID rather than the model name, so it is not tied to one handheld.
+ReShade, AutoHDR and RenoDX HDR mods for Windows games, set up per game without launch options.
 
----
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/SpotiDeck"><img src="assets/SpotiDeck.png" alt="SpotiDeck"></a>
 
-### DeckyEQ
+**[SpotiDeck](https://github.com/Rayekkk/SpotiDeck)**
+[![Release](https://img.shields.io/github/v/release/Rayekkk/SpotiDeck?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/SpotiDeck/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/SpotiDeck/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/SpotiDeck/releases)
 
-<div align="center">
+Spotify player with your library and a balance between game and music volume. Needs Spotify Premium and your own free Spotify developer app.
 
-<a href="https://github.com/Rayekkk/DeckyEQ"><img src="assets/DeckyEQ.png" alt="DeckyEQ" width="640"></a>
+</td>
+</tr>
+</table>
 
-[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyEQ?style=for-the-badge&label=release&color=C2410C&labelColor=141417)](https://github.com/Rayekkk/DeckyEQ/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyEQ/total?style=for-the-badge&label=downloads&color=15803D&labelColor=141417)](https://github.com/Rayekkk/DeckyEQ/releases)
-[![License](https://img.shields.io/github/license/Rayekkk/DeckyEQ?style=for-the-badge&label=license&color=424A53&labelColor=141417)](https://github.com/Rayekkk/DeckyEQ/blob/main/LICENSE)
+Each plugin's page lists its requirements and what was tested.
 
-</div>
+## Common problems
 
-**[DeckyEQ](https://github.com/Rayekkk/DeckyEQ)** brings a live ten-band PipeWire equalizer to Gaming Mode, with a full-screen curve editor for touch and controller, bass, treble, stereo width and a volume boost of up to 12 dB kept from clipping by a limiter. Pick a built-in preset (including Legion Go S and Legion Go 2), save up to 64 of your own, give a game its own sound, and import or export sounds as JSON. Steam's volume and output stay untouched. Requires a working PipeWire audio session; no extra effects packages are needed on the tested SteamOS system.
+| What you see | What to do |
+|---|---|
+| The **Store** tab keeps loading | Check that the address is exactly `https://decky.rayek.workers.dev` and that the handheld is online |
+| A new version is not there yet | The store looks for new releases every hour. Try again later |
+| Legion Go 2 Companion says it is paused | Uninstall the older plugins it replaces, see its [installation steps](https://github.com/Rayekkk/LegionGo2Companion#installation) |
 
----
+Problem with a plugin? Open an issue in that plugin's repository. Problem with the store itself? [Open it here](https://github.com/Rayekkk/RayekDeckyStore/issues).
 
-### SpotiDeck
+## AI disclosure
 
-<div align="center">
+Most of this code was written by AI. I'm an IT engineer, I know what this code does, and I run it on my own hardware. Bugs are on me, not the AI.
 
-<a href="https://github.com/Rayekkk/SpotiDeck"><img src="assets/SpotiDeck.png" alt="SpotiDeck" width="640"></a>
+## About this project
 
-[![Release](https://img.shields.io/github/v/release/Rayekkk/SpotiDeck?style=for-the-badge&label=release&color=C2410C&labelColor=141417)](https://github.com/Rayekkk/SpotiDeck/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/SpotiDeck/total?style=for-the-badge&label=downloads&color=15803D&labelColor=141417)](https://github.com/Rayekkk/SpotiDeck/releases)
-[![License](https://img.shields.io/github/license/Rayekkk/SpotiDeck?style=for-the-badge&label=license&color=424A53&labelColor=141417)](https://github.com/Rayekkk/SpotiDeck/blob/main/LICENSE)
-
-</div>
-
-**[SpotiDeck](https://github.com/Rayekkk/SpotiDeck)** puts Spotify playback, playlists, albums, podcasts, search and your library in the Steam overlay, with separate music and game audio controls and a game/Spotify balance slider. Requires Spotify Premium and your own Spotify Web API Client ID; local playback also requires a Spotify Soloist API key.
-
----
-
-### FSR4 Injector
-
-<div align="center">
-
-<a href="https://github.com/Rayekkk/FSR4Injector"><img src="assets/FSR4Injector.png" alt="FSR4 Injector" width="640"></a>
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/FSR4Injector?style=for-the-badge&label=release&color=C2410C&labelColor=141417)](https://github.com/Rayekkk/FSR4Injector/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/FSR4Injector/total?style=for-the-badge&label=downloads&color=15803D&labelColor=141417)](https://github.com/Rayekkk/FSR4Injector/releases)
-[![License](https://img.shields.io/badge/license-BSD--3_+_LGPL--2.1-424A53?style=for-the-badge&labelColor=141417)](https://github.com/Rayekkk/FSR4Injector#license)
-
-</div>
-
-**[FSR4 Injector](https://github.com/Rayekkk/FSR4Injector)** brings AMD's official FSR 4.1 upscaler, with the Lite model made for handhelds, to games that already use FSR 3.1 on RDNA 3.5 handhelds (Radeon 890M) in SteamOS Gaming Mode. Turn it on per game from the Quick Access Menu; AMD's own library is downloaded from AMD and nothing is patched on disk.
-
----
-
-### DeckyLS
-
-<div align="center">
-
-<a href="https://github.com/Rayekkk/DeckyLS"><img src="assets/DeckyLS.png" alt="DeckyLS" width="640"></a>
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyLS?style=for-the-badge&label=release&color=C2410C&labelColor=141417)](https://github.com/Rayekkk/DeckyLS/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyLS/total?style=for-the-badge&label=downloads&color=15803D&labelColor=141417)](https://github.com/Rayekkk/DeckyLS/releases)
-[![License](https://img.shields.io/github/license/Rayekkk/DeckyLS?style=for-the-badge&label=license&color=424A53&labelColor=141417)](https://github.com/Rayekkk/DeckyLS/blob/main/LICENSE)
-
-</div>
-
-**[DeckyLS](https://github.com/Rayekkk/DeckyLS)** brings Lossless Scaling frame generation to the game you are playing: one menu in the Quick Access Menu with Off / 2× – 8×, flow scale and performance mode, changed live without launch options. It installs the official, unmodified [lsfg-vk](https://lsfg-vk.dev) 2.0 by PancakeTAS from its author's site and shows whether frame generation really runs. Requires Lossless Scaling bought on Steam and switched to its `lsfg-vk` branch.
-
----
-
-### DeckyReshade
-
-<div align="center">
-
-<a href="https://github.com/Rayekkk/DeckyReshade"><img src="assets/DeckyReshade.png" alt="DeckyReshade" width="640"></a>
-
-[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyReshade?style=for-the-badge&label=release&color=C2410C&labelColor=141417)](https://github.com/Rayekkk/DeckyReshade/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyReshade/total?style=for-the-badge&label=downloads&color=15803D&labelColor=141417)](https://github.com/Rayekkk/DeckyReshade/releases)
-[![License](https://img.shields.io/github/license/Rayekkk/DeckyReshade?style=for-the-badge&label=license&color=424A53&labelColor=141417)](https://github.com/Rayekkk/DeckyReshade/blob/main/LICENSE)
-
-</div>
-
-**[DeckyReshade](https://github.com/Rayekkk/DeckyReshade)** sets up ReShade for your Steam and non-Steam games from Gaming Mode and keeps it up to date: turn ReShade, AutoHDR or a RenoDX HDR mod on per game from the Quick Access Menu. ReShade, shaders and mods come straight from their authors, no launch options are needed, and every change can be undone.
-
----
-
-## How it works
-
-There is no server. `plugins.json` is the entire store: Decky fetches it, parses it as a list
-of plugins, and downloads each zip straight from its own GitHub release.
-
-`build_store.py` regenerates the file. It reads `plugin.json` from each plugin repo on GitHub for the
-name, author, description and tags, lists published stable releases, and hashes each new
-published zip so Decky can verify what it downloaded. Every version already in the store stays: if one disappears
-from GitHub, the script stops and leaves `plugins.json` as it is (to retire a version, delete it from
-`plugins.json` by hand). Store artwork is kept in `assets/` and plugin IDs stay stable. Draft and prerelease versions are excluded. **The address never changes.**
-
-```bash
-python build_store.py
-git commit -am "Refresh the store" && git push
-```
-
-The file is served by GitHub Pages from `main`, and `worker.js` fronts it at the address
-above. A push takes a minute or so to appear.
-
-The rebuild runs by itself every hour (`.github/workflows/refresh-store.yml`), so a new release reaches the store
-within about an hour without any manual step. The hourly run commits only when a new version appeared; fresh
-download counts are committed on the Monday run. Run it at any time from **Actions → Refresh store → Run workflow**
-(that run also commits download counts).
-
-<details>
-<summary><b>Why a worker in front of GitHub Pages</b></summary>
-
-The worker exists for one reason. Decky adds an `X-Decky-Version` header, which makes the
-request non-simple, so the browser sends a `OPTIONS` preflight first and only issues the real
-`GET` if the answer names that header. **No static host answers it:** GitHub Pages replies
-405, `raw.githubusercontent` 403, and jsDelivr replies 200 but without
-`Access-Control-Allow-Headers`, which the browser rejects just the same. A blocked request
-leaves the store spinning forever rather than showing an error, because `Store.tsx` has no
-`catch` around the fetch.
-
-It also answers `/versions`, which Decky 3.3.1 calls to check installed plugins for updates: there it returns
-`{"Plugin name": ["newest version", "sha256"]}` built from the same `plugins.json`, the shape the official store
-uses. Without it Decky rejects the answer and never offers an update.
-
-Sorting is the store's job too: the Store tab asks for `?sort_by=name|date|downloads&sort_direction=asc|desc`,
-and the worker sorts by the `created` and `downloads` fields `build_store.py` writes (date means the plugin's first
-release, as in the official store). Download counts are as of the last run of `build_store.py`.
-
-The worker reads whatever `plugins.json` currently says, so a plugin release never needs it redeployed; only a
-change to `worker.js` itself does. `node --test worker.test.mjs` checks it against this repository's `plugins.json`.
-
-</details>
-
-<details>
-<summary><b>What <code>plugins.json</code> has to get right</b></summary>
-
-Three details, all handled by the generator:
-
-- **`artifact`** must be present on every version. Without it Decky falls back to the official
-  CDN, which does not have these plugins.
-- **`hash`** is the SHA-256 of the zip and is verified after download; a mismatch refuses the
-  install.
-- **`name`** must match `plugin.json` exactly, because that is how Decky matches an installed
-  plugin against a store entry when it checks for updates.
-
-</details>
-
----
-
-## License
-
-The plugins are BSD 3-Clause, with third-party parts under their own terms (for example FSR4 Injector's LGPL-2.1
-shim); see each repository for its licence and notices. Not affiliated with Valve,
-Lenovo, AYANEO or the Decky Loader team.
+The store is released under the [BSD 3-Clause](LICENSE) license. Every plugin has its own license in its repository. Not affiliated with Valve, Lenovo, AYANEO or the Decky Loader team.

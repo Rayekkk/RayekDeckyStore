@@ -36,9 +36,14 @@ Plugins from the official store stay installed, but get no update offers while t
 <td width="50%" valign="top">
 <a href="https://github.com/Rayekkk/LegionGo2Companion"><img src="assets/LegionGo2Companion.png" alt="Legion Go 2 Companion"></a>
 
+<div align="center">
+
 **[Legion Go 2 Companion](https://github.com/Rayekkk/LegionGo2Companion)**
+
 [![Release](https://img.shields.io/github/v/release/Rayekkk/LegionGo2Companion?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/LegionGo2Companion/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Rayekkk/LegionGo2Companion/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/LegionGo2Companion/releases)
+
+</div>
 
 TDP, fans, vibration, lighting, buttons, gyro, controller firmware, battery and HDR fixes for the Legion Go 2, also in Desktop Mode. Early beta on the Legion Go and Legion Go S.
 
@@ -46,9 +51,14 @@ TDP, fans, vibration, lighting, buttons, gyro, controller firmware, battery and 
 <td width="50%" valign="top">
 <a href="https://github.com/Rayekkk/Ayaneo3Companion"><img src="assets/Ayaneo3Companion.png" alt="AYANEO 3 Companion"></a>
 
+<div align="center">
+
 **[AYANEO 3 Companion](https://github.com/Rayekkk/Ayaneo3Companion)**
+
 [![Release](https://img.shields.io/github/v/release/Rayekkk/Ayaneo3Companion?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/Ayaneo3Companion/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Rayekkk/Ayaneo3Companion/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/Ayaneo3Companion/releases)
+
+</div>
 
 TDP, fans, vibration, lighting, extra buttons, Magic Modules, charge bypass, speaker tuning and OLED support for the AYANEO 3.
 
@@ -58,9 +68,14 @@ TDP, fans, vibration, lighting, extra buttons, Magic Modules, charge bypass, spe
 <td width="50%" valign="top">
 <a href="https://github.com/Rayekkk/DeckyEQ"><img src="assets/DeckyEQ.png" alt="DeckyEQ"></a>
 
+<div align="center">
+
 **[DeckyEQ](https://github.com/Rayekkk/DeckyEQ)**
+
 [![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyEQ?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyEQ/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyEQ/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyEQ/releases)
+
+</div>
 
 Ten-band equalizer with a curve editor, bass, treble, stereo width, volume boost, presets and a sound for each game.
 
@@ -68,9 +83,14 @@ Ten-band equalizer with a curve editor, bass, treble, stereo width, volume boost
 <td width="50%" valign="top">
 <a href="https://github.com/Rayekkk/DeckyVibranceHDR"><img src="assets/DeckyVibranceHDR.png" alt="Decky Vibrance HDR"></a>
 
+<div align="center">
+
 **[Decky Vibrance HDR](https://github.com/Rayekkk/DeckyVibranceHDR)**
+
 [![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyVibranceHDR?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyVibranceHDR/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyVibranceHDR/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyVibranceHDR/releases)
+
+</div>
 
 Color saturation for SDR and HDR, adjusted to the built-in screen of your handheld, also per game.
 
@@ -80,9 +100,14 @@ Color saturation for SDR and HDR, adjusted to the built-in screen of your handhe
 <td width="50%" valign="top">
 <a href="https://github.com/Rayekkk/FSR4Injector"><img src="assets/FSR4Injector.png" alt="FSR4 Injector"></a>
 
+<div align="center">
+
 **[FSR4 Injector](https://github.com/Rayekkk/FSR4Injector)**
+
 [![Release](https://img.shields.io/github/v/release/Rayekkk/FSR4Injector?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/FSR4Injector/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Rayekkk/FSR4Injector/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/FSR4Injector/releases)
+
+</div>
 
 AMD's official FSR 4.1 in games with FSR 3.1 or newer, for handhelds with RDNA 3.5 graphics such as the Radeon 890M.
 
@@ -90,9 +115,14 @@ AMD's official FSR 4.1 in games with FSR 3.1 or newer, for handhelds with RDNA 3
 <td width="50%" valign="top">
 <a href="https://github.com/Rayekkk/DeckyLS"><img src="assets/DeckyLS.png" alt="DeckyLS"></a>
 
+<div align="center">
+
 **[DeckyLS](https://github.com/Rayekkk/DeckyLS)**
+
 [![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyLS?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyLS/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyLS/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyLS/releases)
+
+</div>
 
 Lossless Scaling frame generation, 2× to 8× per game, changed while you play. Needs Lossless Scaling from Steam.
 
@@ -102,9 +132,14 @@ Lossless Scaling frame generation, 2× to 8× per game, changed while you play. 
 <td width="50%" valign="top">
 <a href="https://github.com/Rayekkk/DeckyReshade"><img src="assets/DeckyReshade.png" alt="DeckyReshade"></a>
 
+<div align="center">
+
 **[DeckyReshade](https://github.com/Rayekkk/DeckyReshade)**
+
 [![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyReshade?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyReshade/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyReshade/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyReshade/releases)
+
+</div>
 
 ReShade, AutoHDR and RenoDX HDR mods for Windows games, set up per game without launch options.
 
@@ -112,9 +147,14 @@ ReShade, AutoHDR and RenoDX HDR mods for Windows games, set up per game without 
 <td width="50%" valign="top">
 <a href="https://github.com/Rayekkk/SpotiDeck"><img src="assets/SpotiDeck.png" alt="SpotiDeck"></a>
 
+<div align="center">
+
 **[SpotiDeck](https://github.com/Rayekkk/SpotiDeck)**
+
 [![Release](https://img.shields.io/github/v/release/Rayekkk/SpotiDeck?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/SpotiDeck/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Rayekkk/SpotiDeck/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/SpotiDeck/releases)
+
+</div>
 
 Spotify player with your library and a balance between game and music volume. Needs Spotify Premium and your own free Spotify developer app.
 

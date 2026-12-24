@@ -40,6 +40,7 @@ REPOS = [
     ("DeckyLS", 10),
     ("DeckyReshade", 11),
     ("DeckyBlackout", 12),
+    ("DeckyFlatpaks", 13),
 ]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "plugins.json")
 

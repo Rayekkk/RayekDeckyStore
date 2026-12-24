@@ -4,7 +4,7 @@
 
 [![Last commit](https://img.shields.io/github/last-commit/Rayekkk/RayekDeckyStore?label=last%20commit&style=flat-square&logoColor=white&logo=git&color=0969DA)](https://github.com/Rayekkk/RayekDeckyStore/commits/main)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-9A6700?style=flat-square&logoColor=white&logo=opensourceinitiative)](LICENSE)
-[![Plugins](https://img.shields.io/badge/plugins-9-6E40C9?style=flat-square)](#plugins)
+[![Plugins](https://img.shields.io/badge/plugins-10-6E40C9?style=flat-square)](#plugins)
 [![System](https://img.shields.io/badge/system-SteamOS-0E7490?style=flat-square&logoColor=white&logo=steam)](#installation)
 
 **All my Decky Loader plugins in one store.** Add one address and they install and update through Decky's own **Store** tab, like plugins from the official store.
@@ -174,6 +174,21 @@ Spotify player with your library and a balance between game and music volume. Ne
 </div>
 
 Turns an OLED screen black while the console keeps running, by hand or after a time without input, and can mute the sound.
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/DeckyFlatpaks"><img src="assets/DeckyFlatpaks.png" alt="Decky Flatpaks"></a>
+
+<div align="center">
+
+**[Decky Flatpaks](https://github.com/Rayekkk/DeckyFlatpaks)**
+
+[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyFlatpaks?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyFlatpaks/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyFlatpaks/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyFlatpaks/releases)
+
+</div>
+
+Updates, installs and removes Flatpak apps in Gaming Mode, and shows new permissions before an update.
 
 </td>
 </tr>

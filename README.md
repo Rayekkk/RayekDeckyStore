@@ -4,7 +4,7 @@
 
 [![Last commit](https://img.shields.io/github/last-commit/Rayekkk/RayekDeckyStore?label=last%20commit&style=flat-square&logoColor=white&logo=git&color=0969DA)](https://github.com/Rayekkk/RayekDeckyStore/commits/main)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-9A6700?style=flat-square&logoColor=white&logo=opensourceinitiative)](LICENSE)
-[![Plugins](https://img.shields.io/badge/plugins-8-6E40C9?style=flat-square)](#plugins)
+[![Plugins](https://img.shields.io/badge/plugins-9-6E40C9?style=flat-square)](#plugins)
 [![System](https://img.shields.io/badge/system-SteamOS-0E7490?style=flat-square&logoColor=white&logo=steam)](#installation)
 
 **All my Decky Loader plugins in one store.** Add one address and they install and update through Decky's own **Store** tab, like plugins from the official store.
@@ -157,6 +157,23 @@ ReShade, AutoHDR and RenoDX HDR mods for Windows games, set up per game without 
 </div>
 
 Spotify player with your library and a balance between game and music volume. Needs Spotify Premium and your own free Spotify developer app.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/DeckyBlackout"><img src="assets/DeckyBlackout.png" alt="Decky Blackout"></a>
+
+<div align="center">
+
+**[Decky Blackout](https://github.com/Rayekkk/DeckyBlackout)**
+
+[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyBlackout?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyBlackout/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyBlackout/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyBlackout/releases)
+
+</div>
+
+Turns an OLED screen black while the console keeps running, by hand or after a time without input, and can mute the sound.
 
 </td>
 </tr>

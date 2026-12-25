@@ -4,7 +4,7 @@
 
 [![Last commit](https://img.shields.io/github/last-commit/Rayekkk/RayekDeckyStore?label=last%20commit&style=flat-square&logoColor=white&logo=git&color=0969DA)](https://github.com/Rayekkk/RayekDeckyStore/commits/main)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-9A6700?style=flat-square&logoColor=white&logo=opensourceinitiative)](LICENSE)
-[![Plugins](https://img.shields.io/badge/plugins-10-6E40C9?style=flat-square)](#plugins)
+[![Plugins](https://img.shields.io/badge/plugins-11-6E40C9?style=flat-square)](#plugins)
 [![System](https://img.shields.io/badge/system-SteamOS-0E7490?style=flat-square&logoColor=white&logo=steam)](#installation)
 
 **All my Decky Loader plugins in one store.** Add one address and they install and update through Decky's own **Store** tab, like plugins from the official store.
@@ -189,6 +189,23 @@ Turns an OLED screen black while the console keeps running, by hand or after a t
 </div>
 
 Updates, installs and removes Flatpak apps in Gaming Mode, and shows new permissions before an update.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rayekkk/DeckyLevels"><img src="assets/DeckyLevels.png" alt="Decky Levels"></a>
+
+<div align="center">
+
+**[Decky Levels](https://github.com/Rayekkk/DeckyLevels)**
+
+[![Release](https://img.shields.io/github/v/release/Rayekkk/DeckyLevels?label=release&style=flat-square&color=C2410C)](https://github.com/Rayekkk/DeckyLevels/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Rayekkk/DeckyLevels/total?label=downloads&style=flat-square&color=15803D)](https://github.com/Rayekkk/DeckyLevels/releases)
+
+</div>
+
+Matching brightness and volume bars in Steam and over games, in your own colors.
 
 </td>
 </tr>
